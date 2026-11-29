@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Prices - AgriConnect</title>
+
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <h1>AgriConnect</h1>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="crop.html">Crops</a></li>
+            <li><a href="market.html" class="active">Market</a></li>
+            <li><a href="Schemes.html">Schemes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h2>Market Prices</h2>
+        <p>Search for crop prices and view current market rates.</p>
+    </section>
+
+    <section class="market-section">
+
+        <h2>Current Crop Prices</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Crop..."
+            onkeyup="searchCrop()">
+
+        <table id="cropTable">
+
+            <tr>
+                <th>Crop Name</th>
+                <th>Price (₹/Quintal)</th>
+            </tr>
+
+            <tr>
+                <td>Rice</td>
+                <td>2200</td>
+            </tr>
+
+            <tr>
+                <td>Wheat</td>
+                <td>2400</td>
+            </tr>
+
+            <tr>
+                <td>Maize</td>
+                <td>1900</td>
+            </tr>
+
+            <tr>
+                <td>Sugarcane</td>
+                <td>3500</td>
+            </tr>
+
+            <tr>
+                <td>Cotton</td>
+                <td>6000</td>
+            </tr>
+
+            <tr>
+                <td>Pulses</td>
+                <td>4500</td>
+            </tr>
+
+          
+
+        </table>
+
+    </section>
+
+    <footer>
+        <p>
+            Multimedia Project | Developed By: Nayan |
+            Roll No: R24CA1CA0078 |
+            Under the Guidance of Prof. Prabhat Kumar
+        </p>
+    </footer>
+
+    <script src="JS/script.js"></script>
+
+</body>
+</html>
